@@ -1,0 +1,5 @@
+{
+  "name": "Vibecoding Idea Builder",
+  "description": "A KakaoTalk-styled chat application powered by Gemini to help users refine app ideas and generate actionable builder requests.",
+  "requestFramePermissions": []
+}
